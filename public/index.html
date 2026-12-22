@@ -3,11 +3,13 @@
 <body>
 <header class="top"><div class="shell nav"><a class="brand" href="/"><span class="brand-mark">›_</span>devfix<span class="dot">.</span></a><nav aria-label="Main navigation"><a href="/" aria-current="page">Registry</a><a href="/docs">API docs</a><a class="nav-github" href="https://github.com/Smit2192/DevFix">GitHub ↗</a></nav></div></header>
 <main class="shell">
-<section class="hero"><div><p class="eyebrow"><span class="live-dot"></span> OPEN SOURCE ERROR REGISTRY</p><h1>Find the error.<br><span>Fix it faster.</span></h1><p class="intro">Search error codes, understand the cause, and find practical troubleshooting steps backed by official documentation.</p></div><div class="terminal"><div class="terminal-top"><span class="window-dots">● ● ●</span><span>devfix / api</span></div><pre><span class="muted">$</span> curl /v1/errors/prisma/P1001
+<section class="hero"><div><p class="eyebrow"><span class="live-dot"></span> OPEN SOURCE ERROR REGISTRY</p><h1>Find the error.<br><span>Fix it faster.</span></h1><p class="intro">Search error codes, understand the cause, and find practical troubleshooting steps backed by official documentation.</p></div><div class="terminal"><div class="terminal-top"><span class="window-dots">● ● ●</span><span>API response excerpt</span></div><pre><span class="muted">$</span> curl localhost:3000/v1/errors/prisma/P1001
 <span class="muted">{</span>
-  <span class="key">"code"</span>: <span class="value">"P1001"</span>,
-  <span class="key">"title"</span>: <span class="value">"Database unreachable"</span>,
-  <span class="key">"verification"</span>: <span class="value">"source-reviewed"</span>
+  <span class="key">"data"</span>: {
+    <span class="key">"code"</span>: <span class="value">"P1001"</span>,
+    <span class="key">"title"</span>: <span class="value">"Database unreachable"</span>,
+    <span class="key">"verification"</span>: <span class="value">"source-reviewed"</span>
+  }
 <span class="muted">}</span></pre><a href="/docs">Explore the API →</a></div></section>
 <section class="search-area" aria-labelledby="registry-title"><div class="section-title"><h2 id="registry-title">Error registry</h2><div class="meta" id="stats">Loading registry…</div></div>
 <form id="search-form" class="search-row"><label class="search-box"><span aria-hidden="true" class="search-icon">⌕</span><span class="sr-only">Search errors</span><input id="search" name="q" type="search" maxlength="160" placeholder="Search P1001, hydration, connection refused…" autocomplete="off"></label><button class="primary" type="submit">Search</button></form>
