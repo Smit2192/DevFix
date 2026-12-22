@@ -21,7 +21,7 @@ The initial registry covers Prisma ORM 6, Node.js 24, PostgreSQL SQLSTATE, Next.
 
 ## Quick start
 
-Requires Node.js 24+ and npm.
+Requires Node.js 22.18+ and npm.
 
 ```sh
 git clone https://github.com/Smit2192/DevFix.git
@@ -51,6 +51,8 @@ curl 'http://127.0.0.1:3000/v1/errors/prisma/P1001'
 List responses use `{data,meta}`; individual lookups use `{data}`. See [API details](docs/API.md).
 
 ## Deploy
+
+For a Docker-free VPS, run `npm run build` and launch `node dist/src/server.js`. The `dist` directory contains the compiled server, website, registry, and runtime dependencies. See the [native Node deployment guide](docs/DEPLOYMENT.md#native-node-deployment-vps-panel) for VPS Panel settings.
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Smit2192/DevFix)
 
