@@ -10,4 +10,29 @@ Node.js 24+ is required for native TypeScript execution. Install locked dependen
 - Restart or redeploy after registry changes. There is no live write API or database.
 - Do not disable TLS checks or expose container management sockets.
 
-CI checks each push and pull request, but this source repository intentionally does not deploy to an unknown hosting provider or require cloud credentials. Deploy using Docker or a Node-compatible host after choosing the infrastructure and reviewing its costs and settings.
+CI checks each push and pull request and builds and smoke-tests the production container. This source repository intentionally does not deploy to an unknown hosting provider or require cloud credentials. Deploy using Docker or a Node-compatible host after choosing the infrastructure and reviewing its costs and settings.
+
+
+## Render demo deployment
+
+The root `render.yaml` describes a single Docker web service with `plan: free`, a /health readiness check, and auto-deploy disabled. Open the README deployment button, authenticate to Render, review the plan and approve. The provider assigns a public HTTPS URL after a successful deploy.
+
+The free service can sleep when idle and is subject to usage quotas; it is not intended for always-on production. See [Render Free limitations](https://render.com/docs/free). Do not upgrade or add paid resources without explicit budget approval.
+
+For a maintainer-owned deployment, configure the linked main branch's auto-deploy trigger to **After CI Checks Pass** if that behavior is desired. The shared Blueprint keeps automatic deployments off so upstream pushes do not redeploy independent users' instances.
+
+## Existing VPS with Docker Compose
+
+Use a separate folder for DevFix. Do not replace existing applications or their proxy configuration.
+
+```sh
+git clone https://github.com/Smit2192/DevFix.git
+cd DevFix
+docker compose config
+docker compose up -d --build
+curl --fail http://127.0.0.1:3080/health
+```
+
+The Compose service listens on loopback only. Set DEVFIX_HOST_PORT if 3080 is occupied. Configure an existing HTTPS reverse proxy with a dedicated hostname pointing to 127.0.0.1:3080, and appropriate request/rate limits; hostname, DNS, and certificate configuration depend on your server. Do not expose the app port directly or alter another site's certificate.
+
+After deploying, check the actual public HTTPS homepage, /docs, /health, /v1/errors/prisma/P1001, and /openapi.json. Validate CORS and verify unknown endpoints return 404. For updates, review the source revision and CI, then rebuild the specific DevFix service. Retain the preceding known-good revision so you can roll back.

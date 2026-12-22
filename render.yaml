@@ -1,0 +1,14 @@
+# One-click demo deployment. Free instances can sleep; review usage limits.
+services:
+  - type: web
+    name: devfix
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeployTrigger: off
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_ENV
+        value: production

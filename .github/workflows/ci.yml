@@ -17,3 +17,29 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run check
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build production image
+        run: docker build --tag devfix:ci .
+      - name: Test production container
+        run: |
+          set -eu
+          container=$(docker run --detach --rm --read-only --cap-drop ALL --security-opt no-new-privileges -p 127.0.0.1:3080:3000 devfix:ci)
+          trap 'docker logs "$container" || true; docker stop "$container" || true' EXIT
+          test "$(docker exec "$container" id -u)" != "0"
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:3080/health > /tmp/devfix-health.json; then break; fi
+            sleep 1
+          done
+          python3 -c 'import json; x=json.load(open("/tmp/devfix-health.json")); assert x["status"]=="ok" and x["entries"]>0'
+          curl --fail --silent http://127.0.0.1:3080/ > /tmp/devfix-home.html
+          grep -q 'DevFix' /tmp/devfix-home.html
+          curl --fail --silent http://127.0.0.1:3080/docs > /tmp/devfix-docs.html
+          grep -q 'API documentation' /tmp/devfix-docs.html
+          curl --fail --silent http://127.0.0.1:3080/v1/errors/prisma/P1001 > /tmp/devfix-error.json
+          python3 -c 'import json; assert json.load(open("/tmp/devfix-error.json"))["data"]["code"]=="P1001"'
+          curl --fail --silent http://127.0.0.1:3080/openapi.json > /tmp/devfix-openapi.json
+          python3 -c 'import json; assert json.load(open("/tmp/devfix-openapi.json"))["openapi"]=="3.1.0"'

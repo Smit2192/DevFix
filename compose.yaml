@@ -1,0 +1,17 @@
+services:
+  devfix:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${DEVFIX_HOST_PORT:-3080}:3000"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    init: true
+    mem_limit: 256m
+    pids_limit: 100
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "3000"

@@ -52,12 +52,16 @@ List responses use `{data,meta}`; individual lookups use `{data}`. See [API deta
 
 ## Deploy
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Smit2192/DevFix)
+
+The optional Render Blueprint deploys the same Docker image on a free demo instance, with manual deploys. Review Render’s quotas and cold-start limitations before approving.
+
 ```sh
 docker build -t devfix .
 docker run --rm -p 127.0.0.1:3000:3000 devfix
 ```
 
-See [deployment notes](docs/DEPLOYMENT.md) before exposing it to the internet. This repository does not yet provide a hosted public service.
+Or run `docker compose up -d --build` for a local reverse-proxy target on port 3080. See [deployment notes](docs/DEPLOYMENT.md) before exposing it to the internet. A dedicated hosted URL has not yet been announced.
 
 ## Contribute
 
