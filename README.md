@@ -1,0 +1,78 @@
+# DevFix
+
+**Find the error. Understand it. Fix it faster.**
+
+DevFix is a community-maintained, source-reviewed developer error registry with a searchable website and a read-only REST API. Browse error codes by framework, find troubleshooting steps, and contribute missing entries through GitHub.
+
+[![CI](https://github.com/Smit2192/DevFix/actions/workflows/ci.yml/badge.svg)](https://github.com/Smit2192/DevFix/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Contribute](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+## What makes DevFix useful?
+
+- Search by code, cause, category, or framework.
+- Explicit version scope and official source links for every entry.
+- Public, versioned JSON API and OpenAPI 3.1 specification.
+- No API key, database, or account needed for self-hosting.
+- Simple JSON contributions with automated schema and duplicate checks.
+- Responsive registry and an interactive API playground.
+
+The initial registry covers Prisma ORM 6, Node.js 24, PostgreSQL SQLSTATE, Next.js, and React. Entries are **source-reviewed guidance**, not claims that a fix was reproduced on every supported version. Do not paste credentials or private logs into search queries.
+
+## Quick start
+
+Requires Node.js 24+ and npm.
+
+```sh
+git clone https://github.com/Smit2192/DevFix.git
+cd DevFix
+npm ci
+npm run check
+npm start
+```
+
+Open <http://127.0.0.1:3000> for the registry, <http://127.0.0.1:3000/docs> for the playground, and <http://127.0.0.1:3000/openapi.json> for the machine-readable specification.
+
+## API
+
+| Method | Path | Purpose |
+| --- | --- | --- |
+| GET | `/v1/errors` | Search and list entries |
+| GET | `/v1/errors/:framework/:code` | Look up a specific error |
+| GET | `/v1/frameworks` | List frameworks and counts |
+| GET | `/health` | Readiness and registry size |
+| GET | `/openapi.json` | OpenAPI specification |
+
+```sh
+curl 'http://127.0.0.1:3000/v1/errors?q=connection&framework=prisma&limit=5'
+curl 'http://127.0.0.1:3000/v1/errors/prisma/P1001'
+```
+
+List responses use `{data,meta}`; individual lookups use `{data}`. See [API details](docs/API.md).
+
+## Deploy
+
+```sh
+docker build -t devfix .
+docker run --rm -p 127.0.0.1:3000:3000 devfix
+```
+
+See [deployment notes](docs/DEPLOYMENT.md) before exposing it to the internet. This repository does not yet provide a hosted public service.
+
+## Contribute
+
+We welcome small, well-sourced contributions from developers at every experience level. Start with [CONTRIBUTING.md](CONTRIBUTING.md), then [open an issue](https://github.com/Smit2192/DevFix/issues/new/choose) or submit a focused pull request.
+
+```text
+registry/<framework>/<code>.json
+src/                 API, schema, OpenAPI
+public/              Search UI and API playground
+test/                Registry and API tests
+.github/             CI and community templates
+```
+
+See [roadmap](ROADMAP.md) and [security reporting](SECURITY.md).
+
+## License
+
+DevFix code and original registry summaries are available under the [MIT License](LICENSE). Linked third-party documentation remains under its respective terms. DevFix is independent and is not affiliated with the frameworks it indexes.
