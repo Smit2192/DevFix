@@ -1,0 +1,16 @@
+{
+  "framework": "prisma",
+  "code": "P1002",
+  "versionScope": "6.x",
+  "category": "network",
+  "title": "Database connection timed out",
+  "cause": "The endpoint was reached but did not respond within the connection deadline.",
+  "solutions": [
+    "Inspect database availability and connection saturation.",
+    "Check latency and configured timeout before increasing it."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1002"
+  ],
+  "verification": "source-reviewed"
+}

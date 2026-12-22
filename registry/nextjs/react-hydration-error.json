@@ -1,0 +1,16 @@
+{
+  "framework": "nextjs",
+  "code": "react-hydration-error",
+  "versionScope": "Current docs",
+  "category": "rendering",
+  "title": "Hydration mismatch",
+  "cause": "The initial browser render differs from the server-generated output.",
+  "solutions": [
+    "Compare server and first client render for time, browser-only data and invalid markup.",
+    "Move browser-only state to an effect or use a deliberate client rendering boundary."
+  ],
+  "sources": [
+    "https://nextjs.org/docs/messages/react-hydration-error"
+  ],
+  "verification": "source-reviewed"
+}

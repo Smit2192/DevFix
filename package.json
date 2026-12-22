@@ -1,0 +1,30 @@
+{
+  "name": "devfix",
+  "version": "0.1.0",
+  "description": "Community-maintained developer error registry and REST API",
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node --watch src/server.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "validate": "node scripts/validate.ts",
+    "check": "npm run validate && npm run typecheck && npm test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@hono/node-server": "2.1.13",
+    "hono": "5.0.5",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  }
+}

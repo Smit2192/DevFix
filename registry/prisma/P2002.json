@@ -1,0 +1,16 @@
+{
+  "framework": "prisma",
+  "code": "P2002",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Duplicate unique value",
+  "cause": "A write conflicts with a uniqueness constraint.",
+  "solutions": [
+    "Identify the conflicting field from the error metadata.",
+    "Use a deliberate conflict response or an appropriate atomic upsert instead of blindly retrying."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2002"
+  ],
+  "verification": "source-reviewed"
+}

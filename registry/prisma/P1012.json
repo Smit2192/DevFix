@@ -1,0 +1,16 @@
+{
+  "framework": "prisma",
+  "code": "P1012",
+  "versionScope": "6.x",
+  "category": "configuration",
+  "title": "Invalid Prisma schema",
+  "cause": "Schema validation failed; the accompanying diagnostic identifies the problem.",
+  "solutions": [
+    "Run npx prisma validate in the project directory.",
+    "Correct the reported field or configuration for the installed Prisma version."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1012"
+  ],
+  "verification": "source-reviewed"
+}

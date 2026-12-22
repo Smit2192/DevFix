@@ -1,0 +1,16 @@
+{
+  "framework": "nodejs",
+  "code": "EADDRINUSE",
+  "versionScope": "24.x",
+  "category": "network",
+  "title": "Port already occupied",
+  "cause": "A process could not bind to a local address because it is already taken.",
+  "solutions": [
+    "Inspect which process owns the port.",
+    "Stop only a process you own and no longer need, or configure a different port."
+  ],
+  "sources": [
+    "https://nodejs.org/download/release/v24.22.2/docs/api/errors.html#common-system-errors"
+  ],
+  "verification": "source-reviewed"
+}

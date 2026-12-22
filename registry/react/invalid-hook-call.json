@@ -1,0 +1,16 @@
+{
+  "framework": "react",
+  "code": "invalid-hook-call",
+  "versionScope": "19.x",
+  "category": "rendering",
+  "title": "Invalid hook invocation",
+  "cause": "A hook was called in an unsupported context, or React installations are inconsistent.",
+  "solutions": [
+    "Check that hooks occur at the top level of components or custom hooks.",
+    "Inspect installed React and React DOM versions and duplicate React copies."
+  ],
+  "sources": [
+    "https://react.dev/warnings/invalid-hook-call-warning"
+  ],
+  "verification": "source-reviewed"
+}

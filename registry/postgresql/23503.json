@@ -1,0 +1,16 @@
+{
+  "framework": "postgresql",
+  "code": "23503",
+  "versionScope": "SQLSTATE / current",
+  "category": "database",
+  "title": "Foreign key conflict",
+  "cause": "A write would break a relationship between records.",
+  "solutions": [
+    "Inspect the foreign key and referenced record.",
+    "Write related records in a valid order without disabling constraints."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/current/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

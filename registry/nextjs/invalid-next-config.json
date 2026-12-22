@@ -1,0 +1,16 @@
+{
+  "framework": "nextjs",
+  "code": "invalid-next-config",
+  "versionScope": "Current docs",
+  "category": "configuration",
+  "title": "Invalid Next.js configuration",
+  "cause": "The configuration contains an unsupported option or incorrect value type.",
+  "solutions": [
+    "Compare options against the documentation for the installed version.",
+    "Use the NextConfig type and remove invalid fields."
+  ],
+  "sources": [
+    "https://nextjs.org/docs/messages/invalid-next-config"
+  ],
+  "verification": "source-reviewed"
+}

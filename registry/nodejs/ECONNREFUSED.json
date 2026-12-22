@@ -1,0 +1,16 @@
+{
+  "framework": "nodejs",
+  "code": "ECONNREFUSED",
+  "versionScope": "24.x",
+  "category": "network",
+  "title": "Connection refused",
+  "cause": "The remote endpoint actively declined the connection.",
+  "solutions": [
+    "Confirm the service is listening at the expected address.",
+    "Check the hostname and port from the same runtime network."
+  ],
+  "sources": [
+    "https://nodejs.org/download/release/v24.22.2/docs/api/errors.html#common-system-errors"
+  ],
+  "verification": "source-reviewed"
+}

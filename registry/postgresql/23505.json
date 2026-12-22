@@ -1,0 +1,16 @@
+{
+  "framework": "postgresql",
+  "code": "23505",
+  "versionScope": "SQLSTATE / current",
+  "category": "database",
+  "title": "Unique constraint conflict",
+  "cause": "A value would violate a uniqueness rule.",
+  "solutions": [
+    "Find the named constraint and conflicting candidate value.",
+    "Handle the conflict explicitly or use an intentional ON CONFLICT strategy."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/current/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

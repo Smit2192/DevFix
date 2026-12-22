@@ -1,0 +1,16 @@
+{
+  "framework": "prisma",
+  "code": "P1000",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Authentication rejected",
+  "cause": "The database rejected the connection credentials.",
+  "solutions": [
+    "Compare the configured account and connection URL with the database credentials.",
+    "Check URL encoding of special characters in passwords without exposing the password."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1000"
+  ],
+  "verification": "source-reviewed"
+}

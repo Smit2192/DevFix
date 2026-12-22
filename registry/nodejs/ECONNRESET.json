@@ -1,0 +1,16 @@
+{
+  "framework": "nodejs",
+  "code": "ECONNRESET",
+  "versionScope": "24.x",
+  "category": "network",
+  "title": "Connection reset",
+  "cause": "The peer unexpectedly closed an established connection.",
+  "solutions": [
+    "Inspect service and proxy logs for connection termination.",
+    "Retry only when the operation is safe to repeat."
+  ],
+  "sources": [
+    "https://nodejs.org/download/release/v24.22.2/docs/api/errors.html#common-system-errors"
+  ],
+  "verification": "source-reviewed"
+}

@@ -1,0 +1,16 @@
+{
+  "framework": "prisma",
+  "code": "P2025",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Required record missing",
+  "cause": "The requested operation depends on records that were not found.",
+  "solutions": [
+    "Inspect the operation filter and required relation.",
+    "Handle a missing record explicitly, accounting for concurrent changes."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2025"
+  ],
+  "verification": "source-reviewed"
+}

@@ -1,0 +1,16 @@
+{
+  "framework": "postgresql",
+  "code": "28P01",
+  "versionScope": "SQLSTATE / current",
+  "category": "configuration",
+  "title": "Password authentication failed",
+  "cause": "Authentication failed for the attempted database login.",
+  "solutions": [
+    "Confirm the account and intended authentication configuration.",
+    "Update the credential securely; never include passwords in shared logs."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/current/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

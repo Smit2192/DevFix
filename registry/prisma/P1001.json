@@ -1,0 +1,16 @@
+{
+  "framework": "prisma",
+  "code": "P1001",
+  "versionScope": "6.x",
+  "category": "network",
+  "title": "Database unreachable",
+  "cause": "The client could not establish a connection to the configured database endpoint.",
+  "solutions": [
+    "Check the host and port from the application environment.",
+    "Verify that the database is running and that the network rules permit that application to reach it."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1001"
+  ],
+  "verification": "source-reviewed"
+}

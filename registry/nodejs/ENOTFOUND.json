@@ -1,0 +1,16 @@
+{
+  "framework": "nodejs",
+  "code": "ENOTFOUND",
+  "versionScope": "24.x",
+  "category": "network",
+  "title": "Hostname resolution failed",
+  "cause": "The hostname could not be resolved by the lookup operation.",
+  "solutions": [
+    "Check spelling and DNS configuration from the runtime.",
+    "Confirm that the hostname exists on the intended network."
+  ],
+  "sources": [
+    "https://nodejs.org/download/release/v24.22.2/docs/api/errors.html#common-system-errors"
+  ],
+  "verification": "source-reviewed"
+}

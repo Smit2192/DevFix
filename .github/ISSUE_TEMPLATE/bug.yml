@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a problem with the API or website
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and reproduction steps
+      description: Remove keys, tokens, private URLs and personal data.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Node.js / browser version and revision
+    validations:
+      required: true

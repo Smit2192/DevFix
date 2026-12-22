@@ -1,0 +1,16 @@
+{
+  "framework": "nodejs",
+  "code": "EACCES",
+  "versionScope": "24.x",
+  "category": "filesystem",
+  "title": "Access denied",
+  "cause": "The operation is not permitted by filesystem access controls.",
+  "solutions": [
+    "Check the process identity and ownership of the target.",
+    "Grant the minimum necessary access or use an authorized location."
+  ],
+  "sources": [
+    "https://nodejs.org/download/release/v24.22.2/docs/api/errors.html#common-system-errors"
+  ],
+  "verification": "source-reviewed"
+}

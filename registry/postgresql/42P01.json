@@ -1,0 +1,16 @@
+{
+  "framework": "postgresql",
+  "code": "42P01",
+  "versionScope": "SQLSTATE / current",
+  "category": "database",
+  "title": "Relation not found",
+  "cause": "The referenced relation is not visible or does not exist.",
+  "solutions": [
+    "Inspect the database, schema and search_path.",
+    "Use the correct qualified relation name or apply the required migration."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/current/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

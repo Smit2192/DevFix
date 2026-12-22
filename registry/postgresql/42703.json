@@ -1,0 +1,16 @@
+{
+  "framework": "postgresql",
+  "code": "42703",
+  "versionScope": "SQLSTATE / current",
+  "category": "database",
+  "title": "Column not found",
+  "cause": "The query references a column that does not resolve.",
+  "solutions": [
+    "Check table aliases, column names and schema version.",
+    "Correct the query or apply the migration that introduces the column."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/current/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

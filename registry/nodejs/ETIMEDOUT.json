@@ -1,0 +1,16 @@
+{
+  "framework": "nodejs",
+  "code": "ETIMEDOUT",
+  "versionScope": "24.x",
+  "category": "network",
+  "title": "Connection or operation timed out",
+  "cause": "A remote operation exceeded a deadline without completing.",
+  "solutions": [
+    "Check network reachability and service latency.",
+    "Use bounded retries only for safe operations and inspect the root cause."
+  ],
+  "sources": [
+    "https://nodejs.org/download/release/v24.22.2/docs/api/errors.html#common-system-errors"
+  ],
+  "verification": "source-reviewed"
+}

@@ -1,0 +1,30 @@
+name: Missing or incorrect error entry
+description: Suggest a source-reviewed developer error or correction
+title: "[Registry]: "
+labels: []
+body:
+  - type: input
+    id: framework
+    attributes:
+      label: Framework and version
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Error code or documented message slug
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What needs to change?
+      description: Include only redacted details and explain the solution in your own words.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official documentation URL
+    validations:
+      required: true

@@ -1,0 +1,16 @@
+{
+  "framework": "nextjs",
+  "code": "module-not-found",
+  "versionScope": "Current docs",
+  "category": "dependency",
+  "title": "Module not found",
+  "cause": "The build could not resolve an imported module.",
+  "solutions": [
+    "Check the import path, casing and installed package.",
+    "Ensure the module is available in the intended client or server environment."
+  ],
+  "sources": [
+    "https://nextjs.org/docs/messages/module-not-found"
+  ],
+  "verification": "source-reviewed"
+}

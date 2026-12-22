@@ -1,0 +1,16 @@
+{
+  "framework": "nodejs",
+  "code": "ENOENT",
+  "versionScope": "24.x",
+  "category": "filesystem",
+  "title": "Path not found",
+  "cause": "A filesystem operation references a missing path component.",
+  "solutions": [
+    "Resolve and inspect the absolute path and working directory.",
+    "Create the expected directory or correct the file path."
+  ],
+  "sources": [
+    "https://nodejs.org/download/release/v24.22.2/docs/api/errors.html#common-system-errors"
+  ],
+  "verification": "source-reviewed"
+}

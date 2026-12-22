@@ -1,0 +1,16 @@
+{
+  "framework": "nodejs",
+  "code": "ERR_MODULE_NOT_FOUND",
+  "versionScope": "24.x",
+  "category": "dependency",
+  "title": "ES module not found",
+  "cause": "An ES module resolution attempt did not locate the requested module.",
+  "solutions": [
+    "Check installed dependencies and the import specifier.",
+    "For a relative ESM import, confirm the path and required file extension."
+  ],
+  "sources": [
+    "https://nodejs.org/download/release/v24.22.2/docs/api/errors.html#err_module_not_found"
+  ],
+  "verification": "source-reviewed"
+}
