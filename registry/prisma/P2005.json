@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2005",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Stored value incompatible",
+  "cause": "A stored field value cannot be interpreted as the declared model type.",
+  "solutions": [
+    "Compare actual column values and schema types; correct incompatible data via a reviewed migration."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2005"
+  ],
+  "verification": "source-reviewed"
+}

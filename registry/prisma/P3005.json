@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P3005",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Existing schema needs baseline",
+  "cause": "Migration initialization encountered a database that already contains objects.",
+  "solutions": [
+    "Follow the official baselining workflow on a backup and verify the migration history."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p3005"
+  ],
+  "verification": "source-reviewed"
+}

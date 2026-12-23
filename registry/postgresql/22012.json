@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "22012",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Division by zero",
+  "cause": "An arithmetic expression evaluates with a zero denominator.",
+  "solutions": [
+    "Handle the zero case explicitly, for example with CASE or NULLIF."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

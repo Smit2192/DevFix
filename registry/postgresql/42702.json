@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "42702",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Ambiguous column reference",
+  "cause": "Multiple visible relations expose a matching unqualified column name.",
+  "solutions": [
+    "Qualify the column using the intended relation alias."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

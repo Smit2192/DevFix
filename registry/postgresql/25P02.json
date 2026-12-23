@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "25P02",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Transaction already failed",
+  "cause": "A prior statement failed and the surrounding transaction is still aborted.",
+  "solutions": [
+    "Roll back the transaction or use a previously established savepoint before continuing."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2029",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Too many query parameters",
+  "cause": "The statement exceeds a connector or database parameter count limit.",
+  "solutions": [
+    "Split large batches into bounded chunks while preserving the required atomicity."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2029"
+  ],
+  "verification": "source-reviewed"
+}

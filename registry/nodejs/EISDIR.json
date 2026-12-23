@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "EISDIR",
+  "versionScope": "24.x",
+  "category": "filesystem",
+  "title": "Expected file but found directory",
+  "cause": "A file operation was passed a path that names a directory.",
+  "solutions": [
+    "Check the path with stat and use the appropriate directory or file operation."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#common-system-errors"
+  ],
+  "verification": "source-reviewed"
+}

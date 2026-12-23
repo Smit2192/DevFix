@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "42701",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Duplicate column definition",
+  "cause": "A schema operation attempts to introduce a column name already used in the relation.",
+  "solutions": [
+    "Inspect existing columns and adjust the migration rather than blindly repeating it."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

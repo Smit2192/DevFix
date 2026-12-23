@@ -8,7 +8,7 @@ const entries = loadRegistry(new URL('../registry', import.meta.url).pathname)
 const example = entries[0]
 
 test('all entries valid, unique and source-reviewed', () => {
-  assert.ok(entries.length >= 25)
+  assert.ok(entries.length >= 100)
   assert.equal(new Set(entries.map(e => keyOf(e.framework,e.code))).size, entries.length)
   for (const e of entries) assert.equal(entrySchema.safeParse(e).success,true)
 })

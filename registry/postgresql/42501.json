@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "42501",
+  "versionScope": "17.x",
+  "category": "configuration",
+  "title": "Insufficient database privileges",
+  "cause": "The active role lacks permission for an operation or object.",
+  "solutions": [
+    "Verify role membership and ask the administrator for the minimum required grants."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

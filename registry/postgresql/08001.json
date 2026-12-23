@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "08001",
+  "versionScope": "17.x",
+  "category": "network",
+  "title": "Connection establishment failed",
+  "cause": "The client could not establish a session with the database.",
+  "solutions": [
+    "Verify network reachability, host and port from the client environment."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

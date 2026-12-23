@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2011",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Required column received null",
+  "cause": "A write attempted to store null in a non-nullable column.",
+  "solutions": [
+    "Supply a valid value or explicitly migrate the field if null is part of the domain model."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2011"
+  ],
+  "verification": "source-reviewed"
+}

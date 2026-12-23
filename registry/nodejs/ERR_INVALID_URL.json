@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "ERR_INVALID_URL",
+  "versionScope": "24.x",
+  "category": "configuration",
+  "title": "URL parsing failed",
+  "cause": "A URL-consuming API could not parse its input.",
+  "solutions": [
+    "Use a valid absolute URL or pass an explicit base when resolving relative paths."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#err_invalid_url"
+  ],
+  "verification": "source-reviewed"
+}

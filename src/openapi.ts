@@ -8,7 +8,7 @@ const ok = (description: string, schema: object) => ({ description, ...json(sche
 const parameter = (name: string, schema: object, location = 'query') => ({ name, in: location, required: location === 'path', schema })
 export const openapi = {
   openapi: '3.1.0',
-  info: { title: 'DevFix API', version: '0.1.0', description: 'Source-reviewed developer error registry. Entries are guidance, not tested reproductions. No API key required.' },
+  info: { title: 'DevFix API', version: '0.2.0', description: 'Source-reviewed developer error registry. Entries are guidance, not tested reproductions. No API key required.' },
   servers: [{ url: '/' }],
   paths: {
     '/v1/errors': { get: { summary: 'Search and list errors', parameters: [

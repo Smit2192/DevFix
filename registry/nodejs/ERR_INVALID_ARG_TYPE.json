@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "ERR_INVALID_ARG_TYPE",
+  "versionScope": "24.x",
+  "category": "configuration",
+  "title": "Invalid argument type",
+  "cause": "A Node API received a value of a type it cannot accept.",
+  "solutions": [
+    "Check the API signature and validate the parameter at the caller."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#err_invalid_arg_type"
+  ],
+  "verification": "source-reviewed"
+}

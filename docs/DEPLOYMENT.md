@@ -5,6 +5,7 @@ Node.js 22.16+ is required for source development and builds. Install locked dep
 - HOST defaults to 127.0.0.1; PORT defaults to 3000.
 - The Dockerfile runs as a non-root user and uses a read-only JSON registry loaded at startup.
 - Use the health endpoint for readiness.
+- Set optional `PUBLIC_SITE_URL` to your own HTTP(S) origin for canonical pages, sitemap and robots.txt. The default is the official preview origin.
 - Public deployments should place the service behind HTTPS, configure request size and rate limits, set timeouts, and monitor CPU/memory/availability.
 - Avoid logging raw query strings (users may accidentally paste secrets).
 - Restart or redeploy after registry changes. There is no live write API or database.

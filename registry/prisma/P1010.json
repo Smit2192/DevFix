@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P1010",
+  "versionScope": "6.x",
+  "category": "configuration",
+  "title": "Database access denied",
+  "cause": "The configured account lacks access to the target database.",
+  "solutions": [
+    "Review role grants with the administrator and grant only the privileges required."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1010"
+  ],
+  "verification": "source-reviewed"
+}

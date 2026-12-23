@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "22023",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Invalid parameter value",
+  "cause": "A function or database setting receives a value outside its accepted domain.",
+  "solutions": [
+    "Review the relevant function or setting documentation and constrain inputs."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

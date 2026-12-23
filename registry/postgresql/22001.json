@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "22001",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "String exceeds column width",
+  "cause": "A text value is longer than the destination type allows.",
+  "solutions": [
+    "Validate input length or plan a migration to a wider appropriate type."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

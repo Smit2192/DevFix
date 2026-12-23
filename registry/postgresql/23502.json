@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "23502",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Null violates column rule",
+  "cause": "A required database column was assigned null.",
+  "solutions": [
+    "Supply a valid value or explicitly review whether the column should allow nulls."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

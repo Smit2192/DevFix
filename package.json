@@ -1,6 +1,6 @@
 {
   "name": "devfix",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Community-maintained developer error registry and REST API",
   "scripts": {
     "start": "node --experimental-strip-types src/server.ts",
@@ -10,7 +10,8 @@
     "validate": "node --experimental-strip-types scripts/validate.ts",
     "check": "npm run validate && npm run typecheck && npm test",
     "build": "node scripts/build.mjs",
-    "test:build": "node scripts/smoke-build.mjs"
+    "test:build": "node scripts/smoke-build.mjs",
+    "benchmark": "node scripts/benchmark.mjs"
   },
   "keywords": [],
   "author": "",

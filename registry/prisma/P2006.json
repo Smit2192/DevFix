@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2006",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Invalid model field value",
+  "cause": "The submitted value is incompatible with a model field.",
+  "solutions": [
+    "Validate the input against the Prisma schema and convert to the expected type explicitly."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2006"
+  ],
+  "verification": "source-reviewed"
+}

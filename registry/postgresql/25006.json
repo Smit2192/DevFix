@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "25006",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Write attempted in read-only transaction",
+  "cause": "The session or transaction disallows the attempted write.",
+  "solutions": [
+    "Route writes to an authorized writable database and verify transaction settings."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

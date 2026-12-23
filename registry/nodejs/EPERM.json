@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "EPERM",
+  "versionScope": "24.x",
+  "category": "filesystem",
+  "title": "Operation prohibited",
+  "cause": "The operating system denied an operation because of permissions or policy.",
+  "solutions": [
+    "Check ownership, process identity and platform-specific restrictions."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#common-system-errors"
+  ],
+  "verification": "source-reviewed"
+}

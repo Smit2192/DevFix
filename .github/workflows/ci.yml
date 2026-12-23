@@ -22,6 +22,22 @@ jobs:
       - run: npm run check
       - run: npm run build
       - run: npm run test:build
+      - run: npm run benchmark
+      - run: npm ci --prefix packages/mcp --ignore-scripts --no-audit --no-fund
+      - run: npm --prefix packages/mcp test
+      - run: npm pack ./packages/sdk --dry-run
+      - name: Package validated release
+        if: github.event_name == 'push' && matrix.node == 24
+        run: |
+          mkdir -p artifacts
+          npm pack ./packages/sdk --pack-destination artifacts
+          tar -czf artifacts/devfix-native-linux.tar.gz -C dist .
+      - uses: actions/upload-artifact@v7
+        if: github.event_name == 'push' && matrix.node == 24
+        with:
+          name: devfix-v0.2.0
+          path: artifacts/
+          if-no-files-found: error
   container:
     runs-on: ubuntu-latest
     timeout-minutes: 15

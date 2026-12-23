@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P1003",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Missing database",
+  "cause": "The URL identifies a database or SQLite file that is absent.",
+  "solutions": [
+    "Confirm the target database name and provisioning; create it through the approved provisioning process if needed."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1003"
+  ],
+  "verification": "source-reviewed"
+}

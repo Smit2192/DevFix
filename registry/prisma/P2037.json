@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2037",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Connection limit exceeded",
+  "cause": "Database connection capacity has been exhausted.",
+  "solutions": [
+    "Review pool counts across app replicas and reduce unnecessary connections before increasing limits."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2037"
+  ],
+  "verification": "source-reviewed"
+}

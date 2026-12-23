@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "ERR_STREAM_WRITE_AFTER_END",
+  "versionScope": "24.x",
+  "category": "filesystem",
+  "title": "Write after stream end",
+  "cause": "Code attempted to write to a writable stream after ending it.",
+  "solutions": [
+    "Coordinate stream lifecycle and wait for completion before closing the writer."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#err_stream_write_after_end"
+  ],
+  "verification": "source-reviewed"
+}

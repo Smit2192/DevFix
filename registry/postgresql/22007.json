@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "22007",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Malformed datetime",
+  "cause": "A datetime value cannot be parsed in the expected format.",
+  "solutions": [
+    "Send an unambiguous ISO date or timestamp using a typed parameter."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

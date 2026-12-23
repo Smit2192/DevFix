@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2034",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Transaction conflict",
+  "cause": "Concurrent writes or deadlock detection forced a transaction to fail.",
+  "solutions": [
+    "Retry the entire eligible transaction with bounded backoff and use consistent lock ordering."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2034"
+  ],
+  "verification": "source-reviewed"
+}

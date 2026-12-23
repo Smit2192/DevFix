@@ -56,7 +56,9 @@ try {
   assert.match(await (await get('/docs')).text(), /API documentation/)
   assert.equal((await (await get('/v1/errors/prisma/P1001')).json()).data.code, 'P1001')
   assert.equal((await (await get('/openapi.json')).json()).openapi, '3.1.0')
-  console.info('Native deployment smoke test passed (isolated release, five routes).')
+  assert.match(await (await get('/errors/prisma/P1001')).text(), /rel="canonical"/)
+  assert.match(await (await get('/sitemap.xml')).text(), /errors\/prisma\/P1001/)
+  console.info('Native deployment smoke test passed (isolated release, seven routes).')
 } finally {
   if (child && child.exitCode === null && child.signalCode === null) {
     const exited = once(child, 'exit')

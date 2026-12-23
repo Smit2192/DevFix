@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2021",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Missing table",
+  "cause": "A model references a table absent from the connected database.",
+  "solutions": [
+    "Check the database and schema, then verify that expected migrations were deployed."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2021"
+  ],
+  "verification": "source-reviewed"
+}

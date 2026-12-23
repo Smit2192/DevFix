@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "42804",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Type mismatch",
+  "cause": "An SQL expression has a type incompatible with its destination or context.",
+  "solutions": [
+    "Use suitable parameter types or a deliberate validated conversion."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

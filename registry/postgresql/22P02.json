@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "22P02",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Invalid type representation",
+  "cause": "Input text cannot be converted to the requested SQL type.",
+  "solutions": [
+    "Validate and bind values with the correct type before executing the query."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

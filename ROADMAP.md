@@ -1,20 +1,19 @@
 # Roadmap
 
 ## 0.1 — MVP
-- Read-only REST API and search interface
-- Source-reviewed, structured seed registry
-- OpenAPI specification and playground
-- Schema and endpoint tests, CI, deployment guides, contribution templates
+- Read-only REST API, search interface and initial registry
+- OpenAPI, CI and deployment guides
+
+## 0.2 — Shipped in source
+- 100 source-reviewed entries
+- Shareable error pages, sitemap, robots and metadata
+- npm-format SDK and local read-only MCP server
+- Local HTTP performance benchmark and CI artifacts
 
 ## Next
-- Expand source-reviewed entries one framework at a time
 - Add runnable reproductions with documented version and environment
 - Link checking and reviewer tooling without executing untrusted code
-- Add category metadata and localized guidance
-
-## Future
-- TypeScript SDK, CLI and editor integration
-- MCP read-only lookup server
-- Public hosting with observability and abuse controls
+- Localized guidance, CLI and editor integration
+- Improve hosting observability and abuse controls
 
 These are proposals, not release commitments. Open an issue before starting large changes.

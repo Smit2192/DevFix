@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P1014",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Missing mapped database object",
+  "cause": "A model points to a physical object that is absent.",
+  "solutions": [
+    "Compare schema mappings with the actual database and apply reviewed migrations."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1014"
+  ],
+  "verification": "source-reviewed"
+}

@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2022",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Missing column",
+  "cause": "The generated query references a column absent from the target table.",
+  "solutions": [
+    "Compare the deployed schema and generated client; apply reviewed migrations and regenerate the client."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2022"
+  ],
+  "verification": "source-reviewed"
+}

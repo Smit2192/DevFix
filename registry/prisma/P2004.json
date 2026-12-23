@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2004",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Database constraint rejected write",
+  "cause": "A database-side rule rejected a requested change.",
+  "solutions": [
+    "Inspect the reported constraint and adjust the input to satisfy its business rule."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2004"
+  ],
+  "verification": "source-reviewed"
+}

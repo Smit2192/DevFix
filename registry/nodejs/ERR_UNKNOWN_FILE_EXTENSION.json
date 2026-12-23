@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "ERR_UNKNOWN_FILE_EXTENSION",
+  "versionScope": "24.x (TypeScript entry also applies to 22.x with compatible flags)",
+  "category": "dependency",
+  "title": "Unrecognized module file extension",
+  "cause": "The active module loader cannot execute the supplied file extension.",
+  "solutions": [
+    "Compile TypeScript to JavaScript or use the supported type-stripping option for the Node version."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#err_unknown_file_extension"
+  ],
+  "verification": "source-reviewed"
+}

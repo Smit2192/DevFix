@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "EMFILE",
+  "versionScope": "24.x",
+  "category": "filesystem",
+  "title": "Open file descriptors exhausted",
+  "cause": "The process has reached its limit for simultaneously open descriptors.",
+  "solutions": [
+    "Close handles reliably, bound concurrency, and review the process limit."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#common-system-errors"
+  ],
+  "verification": "source-reviewed"
+}

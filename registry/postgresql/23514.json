@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "23514",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Check rule violation",
+  "cause": "The proposed row fails a CHECK expression.",
+  "solutions": [
+    "Inspect the constraint definition and correct the fields that violate it."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2024",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Connection pool wait expired",
+  "cause": "A queued operation could not acquire a connection before its deadline.",
+  "solutions": [
+    "Reuse client instances, shorten transactions, and size pools against database connection capacity."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2024"
+  ],
+  "verification": "source-reviewed"
+}

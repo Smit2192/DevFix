@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "08007",
+  "versionScope": "17.x",
+  "category": "network",
+  "title": "Unknown transaction result",
+  "cause": "The connection failed before the client could determine the transaction outcome.",
+  "solutions": [
+    "Check durable business identifiers before retrying to avoid duplicate writes."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

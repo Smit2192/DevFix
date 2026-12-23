@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2028",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Transaction lifecycle error",
+  "cause": "The transaction context became invalid or the transaction operation failed.",
+  "solutions": [
+    "Check for expired or closed transactions and keep interactive transactions short."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2028"
+  ],
+  "verification": "source-reviewed"
+}

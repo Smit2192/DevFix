@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2010",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Raw SQL execution failed",
+  "cause": "The database rejected a raw statement during execution.",
+  "solutions": [
+    "Inspect the nested database error and test a parameterized statement against a development database."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2010"
+  ],
+  "verification": "source-reviewed"
+}

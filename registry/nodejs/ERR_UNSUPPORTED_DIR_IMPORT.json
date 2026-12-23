@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "ERR_UNSUPPORTED_DIR_IMPORT",
+  "versionScope": "24.x",
+  "category": "dependency",
+  "title": "ES module directory import unsupported",
+  "cause": "An ESM specifier points at a directory rather than a supported entry file.",
+  "solutions": [
+    "Use an explicit file import or a package-defined public export."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#err_unsupported_dir_import"
+  ],
+  "verification": "source-reviewed"
+}

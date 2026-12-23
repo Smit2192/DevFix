@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2015",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Related record missing",
+  "cause": "A referenced relation target could not be located.",
+  "solutions": [
+    "Check the related identifier and create or connect the intended existing record."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2015"
+  ],
+  "verification": "source-reviewed"
+}

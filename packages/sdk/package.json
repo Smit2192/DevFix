@@ -1,0 +1,13 @@
+{
+  "name": "@techyaro/devfix-sdk",
+  "version": "0.2.0",
+  "description": "Dependency-free JavaScript and TypeScript client for DevFix",
+  "type": "module",
+  "license": "MIT",
+  "engines": {"node": ">=22.16.0"},
+  "exports": {".": {"types": "./index.d.ts", "import": "./index.js", "default": "./index.js"}},
+  "types": "./index.d.ts",
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "repository": {"type": "git", "url": "https://github.com/Techyaro-Solutions/DevFix.git", "directory": "packages/sdk"},
+  "publishConfig": {"access": "public"}
+}

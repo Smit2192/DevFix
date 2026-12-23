@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2014",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Required relation violation",
+  "cause": "A requested change would leave a mandatory relation unsatisfied.",
+  "solutions": [
+    "Preserve the relationship or use a reviewed migration if the business requirement has changed."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2014"
+  ],
+  "verification": "source-reviewed"
+}

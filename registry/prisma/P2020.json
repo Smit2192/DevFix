@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2020",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Value outside type range",
+  "cause": "A submitted value exceeds the supported range for its database type.",
+  "solutions": [
+    "Validate numeric or date limits before writing and choose a suitable schema type."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2020"
+  ],
+  "verification": "source-reviewed"
+}

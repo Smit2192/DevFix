@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "42883",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Function signature not found",
+  "cause": "No visible function or operator matches the provided name and argument types.",
+  "solutions": [
+    "Check argument types, schema search path and extension installation."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

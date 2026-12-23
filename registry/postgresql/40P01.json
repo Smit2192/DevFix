@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "40P01",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Deadlock detected",
+  "cause": "Transactions hold locks that each other needs, creating a wait cycle.",
+  "solutions": [
+    "Use consistent lock ordering, shorter transactions and bounded whole-transaction retries."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

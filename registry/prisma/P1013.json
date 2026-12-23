@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P1013",
+  "versionScope": "6.x",
+  "category": "configuration",
+  "title": "Malformed connection URL",
+  "cause": "The database URL cannot be interpreted by its connector.",
+  "solutions": [
+    "Check the scheme, host, path and percent-encoding of credential characters."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1013"
+  ],
+  "verification": "source-reviewed"
+}

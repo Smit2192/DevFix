@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "EPIPE",
+  "versionScope": "24.x",
+  "category": "network",
+  "title": "Broken pipe write",
+  "cause": "A write targets a pipe or socket whose reading end has closed.",
+  "solutions": [
+    "Handle stream errors and stop writing when the peer disconnects."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#common-system-errors"
+  ],
+  "verification": "source-reviewed"
+}

@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "57014",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Query canceled",
+  "cause": "A statement was interrupted by cancellation or a configured time limit.",
+  "solutions": [
+    "Inspect the cancellation source and query plan; retry only if the operation is safe."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

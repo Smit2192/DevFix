@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "22003",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Numeric range exceeded",
+  "cause": "A calculation or conversion exceeds the target numeric representation.",
+  "solutions": [
+    "Choose a suitable numeric type and validate arithmetic bounds."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

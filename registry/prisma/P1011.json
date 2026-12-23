@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P1011",
+  "versionScope": "6.x",
+  "category": "network",
+  "title": "TLS connection failure",
+  "cause": "The initial TLS negotiation failed between Prisma and the database.",
+  "solutions": [
+    "Verify the certificate chain, hostname and required TLS settings; do not disable certificate checks as a workaround."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1011"
+  ],
+  "verification": "source-reviewed"
+}

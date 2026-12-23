@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "53300",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Too many connections",
+  "cause": "The server cannot allocate another session within its connection budget.",
+  "solutions": [
+    "Reduce idle and duplicate pools, then review server capacity with the administrator."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

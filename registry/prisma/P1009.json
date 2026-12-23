@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P1009",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Database already exists",
+  "cause": "A create-database operation targeted an existing name.",
+  "solutions": [
+    "Confirm the intended target; use the existing database or choose a distinct name."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1009"
+  ],
+  "verification": "source-reviewed"
+}

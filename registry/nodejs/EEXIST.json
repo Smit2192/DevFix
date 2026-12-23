@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "EEXIST",
+  "versionScope": "24.x",
+  "category": "filesystem",
+  "title": "Path already exists",
+  "cause": "An exclusive creation operation targets something that is already present.",
+  "solutions": [
+    "Use an appropriate unique path or handle the existing object without deleting it blindly."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#common-system-errors"
+  ],
+  "verification": "source-reviewed"
+}

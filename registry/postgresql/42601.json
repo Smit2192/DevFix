@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "42601",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "SQL syntax rejected",
+  "cause": "The statement is not valid PostgreSQL syntax.",
+  "solutions": [
+    "Use the reported statement position and test the corrected query in development."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

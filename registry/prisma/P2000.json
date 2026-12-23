@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2000",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Column capacity exceeded",
+  "cause": "The value exceeds the storage width defined for its column.",
+  "solutions": [
+    "Validate input length or plan a reviewed schema migration to increase capacity."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2000"
+  ],
+  "verification": "source-reviewed"
+}

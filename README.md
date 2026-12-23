@@ -14,11 +14,17 @@ DevFix is a community-maintained, source-reviewed developer error registry with 
 - [Interactive API documentation](https://devfix-06f28332.modrix.online/docs)
 - [OpenAPI 3.1 specification](https://devfix-06f28332.modrix.online/openapi.json)
 
-The public preview currently includes 25 source-reviewed entries across five ecosystems. No account or API key is needed. Please use the shared service responsibly; self-host for heavy or production workloads.
+Version 0.2.0 includes 100 source-reviewed entries across five ecosystems. The hosted preview may lag behind the latest GitHub release until redeployed. No account or API key is needed. Please use the shared service responsibly; self-host for heavy or production workloads.
 
 ```sh
 curl 'https://devfix-06f28332.modrix.online/v1/errors/prisma/P1001'
 ```
+
+## Developer integrations
+
+- [npm SDK](packages/sdk/README.md): dependency-free client with TypeScript declarations. Install the packed tarball from a GitHub clone; not yet on npm.
+- [MCP server](packages/mcp/README.md): local stdio integration for compatible AI coding clients, with three read-only tools.
+- [Error directory](https://devfix-06f28332.modrix.online/errors): shareable guides and search-engine friendly pages (available once v0.2.0 is deployed).
 
 ## What makes DevFix useful?
 
@@ -61,6 +67,14 @@ curl 'http://127.0.0.1:3000/v1/errors/prisma/P1001'
 ```
 
 List responses use `{data,meta}`; individual lookups use `{data}`. See [API details](docs/API.md).
+
+Successful main-branch CI on Node 24 also packages the SDK and compiled native deployment as downloadable GitHub Actions artifacts (requires GitHub sign-in). VPS activation remains manual.
+
+## Testing and performance
+
+Run `npm run check && npm run build && npm run test:build && npm run benchmark`. The benchmark sends 1,000 requests to a local compiled server with 20 concurrent workers and reports latency percentiles and errors. Results depend on the machine; this is not a production capacity guarantee.
+
+Run `npm ci --prefix packages/mcp --ignore-scripts && npm --prefix packages/mcp test` for a real MCP stdio protocol test.
 
 ## Deploy
 

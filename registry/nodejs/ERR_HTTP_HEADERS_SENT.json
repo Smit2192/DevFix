@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "ERR_HTTP_HEADERS_SENT",
+  "versionScope": "24.x",
+  "category": "network",
+  "title": "Response headers already sent",
+  "cause": "Code tried to change response headers after they were committed.",
+  "solutions": [
+    "Return after sending a response and avoid multiple competing response paths."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#err_http_headers_sent"
+  ],
+  "verification": "source-reviewed"
+}

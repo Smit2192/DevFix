@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "ERR_OUT_OF_RANGE",
+  "versionScope": "24.x",
+  "category": "configuration",
+  "title": "Argument outside permitted range",
+  "cause": "A numeric or indexed argument falls outside the API's accepted bounds.",
+  "solutions": [
+    "Validate the argument against documented minimum and maximum values."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#err_out_of_range"
+  ],
+  "verification": "source-reviewed"
+}

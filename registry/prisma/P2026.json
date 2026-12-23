@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2026",
+  "versionScope": "6.x",
+  "category": "configuration",
+  "title": "Connector capability mismatch",
+  "cause": "A query invokes functionality unavailable for the selected provider.",
+  "solutions": [
+    "Use a supported equivalent or change the provider only as part of a planned migration."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2026"
+  ],
+  "verification": "source-reviewed"
+}

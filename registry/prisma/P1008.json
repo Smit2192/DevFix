@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P1008",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Operation timeout",
+  "cause": "A database operation exhausted its allotted time.",
+  "solutions": [
+    "Inspect slow queries and lock waits; adjust the timeout only after understanding the workload."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1008"
+  ],
+  "verification": "source-reviewed"
+}

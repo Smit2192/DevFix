@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "3F000",
+  "versionScope": "17.x",
+  "category": "configuration",
+  "title": "Unknown schema",
+  "cause": "The requested schema is absent in the connected database.",
+  "solutions": [
+    "Check schema spelling, search path and provisioning."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

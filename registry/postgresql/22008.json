@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "22008",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Datetime range exceeded",
+  "cause": "A date or time component falls outside its supported range.",
+  "solutions": [
+    "Validate calendar components and the destination type's range."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

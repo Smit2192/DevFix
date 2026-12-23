@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2012",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Required value omitted",
+  "cause": "An input path does not contain a value required by the operation.",
+  "solutions": [
+    "Inspect nested create or update data and supply the missing value."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2012"
+  ],
+  "verification": "source-reviewed"
+}

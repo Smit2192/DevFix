@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "23P01",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Exclusion constraint conflict",
+  "cause": "A row overlaps an existing row in a way prohibited by an exclusion rule.",
+  "solutions": [
+    "Inspect the conflicting key or range and reject or adjust the new row."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

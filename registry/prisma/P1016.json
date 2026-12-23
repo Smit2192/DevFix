@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P1016",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Raw SQL parameter mismatch",
+  "cause": "The number of raw query inputs differs from the number of placeholders.",
+  "solutions": [
+    "Match parameters to placeholders and use tagged parameterized raw SQL."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1016"
+  ],
+  "verification": "source-reviewed"
+}

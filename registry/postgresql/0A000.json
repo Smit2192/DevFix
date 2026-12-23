@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "0A000",
+  "versionScope": "17.x",
+  "category": "configuration",
+  "title": "Feature unavailable",
+  "cause": "The requested SQL operation uses a capability the server does not support.",
+  "solutions": [
+    "Check the target PostgreSQL version and replace the unsupported operation."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

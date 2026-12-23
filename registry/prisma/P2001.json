@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P2001",
+  "versionScope": "6.x",
+  "category": "database",
+  "title": "Record lookup missing",
+  "cause": "The query predicate refers to a row that is not present.",
+  "solutions": [
+    "Check the identifier and use an explicit not-found response where appropriate."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p2001"
+  ],
+  "verification": "source-reviewed"
+}

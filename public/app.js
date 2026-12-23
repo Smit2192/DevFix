@@ -30,10 +30,11 @@ function detail(entry, move = false) {
   })
   const path='/v1/errors/'+encodeURIComponent(entry.framework)+'/'+encodeURIComponent(entry.code)
   const link = el('a','View JSON ↗');link.href=path
+  const guide = el('a','Open shareable guide ↗');guide.href=path.replace('/v1/','/')
   const pathBox=el('div',undefined,'detail-path'),copy=el('button','Copy','secondary')
   copy.type='button';copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.origin+path);copy.textContent='Copied'}catch{copy.textContent='Copy unavailable'}})
   pathBox.append(el('code',path),copy)
-  panel.replaceChildren(top,el('h2',entry.title),el('p','Source-reviewed guidance · reproduction not run','verification'),el('h3','Why it happens'),el('p',entry.cause),el('h3','Troubleshooting'),steps,el('h3','Official references'),sources,el('h3','API endpoint'),pathBox,link)
+  panel.replaceChildren(top,el('h2',entry.title),el('p','Source-reviewed guidance · reproduction not run','verification'),el('h3','Why it happens'),el('p',entry.cause),el('h3','Troubleshooting'),steps,el('h3','Official references'),sources,el('h3','API endpoint'),pathBox,link,el('span',' · ' ),guide)
   if(move && matchMedia('(max-width: 780px)').matches) panel.scrollIntoView({block:'start'})
 }
 function emptyDetail() {

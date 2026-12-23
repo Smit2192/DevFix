@@ -1,0 +1,15 @@
+{
+  "framework": "nodejs",
+  "code": "ERR_PACKAGE_PATH_NOT_EXPORTED",
+  "versionScope": "24.x",
+  "category": "dependency",
+  "title": "Package subpath is private",
+  "cause": "An import targets a subpath excluded from the package exports map.",
+  "solutions": [
+    "Use a documented public entry point rather than internal package files."
+  ],
+  "sources": [
+    "https://r2.nodejs.org/docs/latest-v24.x/api/errors.html#err_package_path_not_exported"
+  ],
+  "verification": "source-reviewed"
+}

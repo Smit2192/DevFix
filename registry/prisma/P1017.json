@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P1017",
+  "versionScope": "6.x",
+  "category": "network",
+  "title": "Database disconnected",
+  "cause": "The database end of the connection terminated the session.",
+  "solutions": [
+    "Inspect server and proxy logs for restarts or idle timeouts; reconnect and retry only safe operations."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1017"
+  ],
+  "verification": "source-reviewed"
+}

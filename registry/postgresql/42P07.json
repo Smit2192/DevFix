@@ -1,0 +1,15 @@
+{
+  "framework": "postgresql",
+  "code": "42P07",
+  "versionScope": "17.x",
+  "category": "database",
+  "title": "Table already exists",
+  "cause": "A create statement targets a relation name already present in the schema.",
+  "solutions": [
+    "Review the existing object and migration history before changing it."
+  ],
+  "sources": [
+    "https://www.postgresql.org/docs/17/errcodes-appendix.html"
+  ],
+  "verification": "source-reviewed"
+}

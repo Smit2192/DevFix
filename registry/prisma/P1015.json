@@ -1,0 +1,15 @@
+{
+  "framework": "prisma",
+  "code": "P1015",
+  "versionScope": "6.x",
+  "category": "configuration",
+  "title": "Unsupported database version",
+  "cause": "The schema requests a feature unavailable in the connected database version.",
+  "solutions": [
+    "Check connector compatibility and use a supported database version or revise the schema."
+  ],
+  "sources": [
+    "https://www.prisma.io/docs/orm/v6/reference/error-reference#p1015"
+  ],
+  "verification": "source-reviewed"
+}
