@@ -21,7 +21,7 @@ The initial registry covers Prisma ORM 6, Node.js 24, PostgreSQL SQLSTATE, Next.
 
 ## Quick start
 
-Requires Node.js 22.18+ and npm.
+Requires Node.js 22.16+ and npm.
 
 ```sh
 git clone https://github.com/Smit2192/DevFix.git

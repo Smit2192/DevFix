@@ -1,6 +1,6 @@
 # Deploying DevFix
 
-Node.js 22.18+ is required for source development and builds. Install locked dependencies using `npm ci --ignore-scripts`.
+Node.js 22.16+ is required for source development and builds. Install locked dependencies using `npm ci --ignore-scripts`.
 
 - HOST defaults to 127.0.0.1; PORT defaults to 3000.
 - The Dockerfile runs as a non-root user and uses a read-only JSON registry loaded at startup.
@@ -24,7 +24,7 @@ For a maintainer-owned deployment, configure the linked main branch's auto-deplo
 ## Native Node deployment (VPS Panel)
 
 Use this option on a host that runs Node.js directly without Docker or Podman.
-Install Node.js 22.18+ (Node.js 24 recommended), then:
+Install Node.js 22.16+ (Node.js 24 recommended), then:
 
 ```sh
 npm ci --ignore-scripts
