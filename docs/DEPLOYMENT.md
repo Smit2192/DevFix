@@ -57,7 +57,7 @@ Choose a separate unused hostname when testing alongside an existing deployment.
 Use a separate folder for DevFix. Do not replace existing applications or their proxy configuration.
 
 ```sh
-git clone https://github.com/Smit2192/DevFix.git
+git clone https://github.com/Techyaro-Solutions/DevFix.git
 cd DevFix
 docker compose config
 docker compose up -d --build
